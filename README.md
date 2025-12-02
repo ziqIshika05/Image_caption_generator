@@ -22,8 +22,7 @@ make
 python setup.py build
 python setup.py install
 cd ../../
-git clone https://github.com/yunjey/pytorch-tutorial.git
-cd pytorch-tutorial/tutorials/03-advanced/image_captioning/
+git clone <url>
 ```
 
 #### 2. Download the dataset
